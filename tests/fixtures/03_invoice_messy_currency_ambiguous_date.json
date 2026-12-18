@@ -1,0 +1,6 @@
+{
+  "text": "*** INVOICE ***\nFrom -- Riverstone Cafe\nTo: Maya Iyer\nInv# RC/77-A\nDt: 03/11/2026\nGST Rs. 1,125.00\nTOTAL PAYABLE: Rs. 7,375/-\nitems smudged, rest of page missing",
+  "expected_document_type": "invoice",
+  "must_be_null": ["due_date"],
+  "must_be_present": ["vendor_name", "customer_name", "invoice_number", "invoice_date", "total_amount", "tax_amount"]
+}

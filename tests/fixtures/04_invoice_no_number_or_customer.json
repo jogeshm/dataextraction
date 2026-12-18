@@ -1,0 +1,6 @@
+{
+  "text": "INVOICE\nSeller: Pine & Co\nDate: 8 Oct 2026\nTotal: EUR 420.00\nPaid in cash.\nCustomer name torn off. Invoice number unreadable.",
+  "expected_document_type": "invoice",
+  "must_be_null": ["customer_name", "invoice_number", "due_date", "tax_amount"],
+  "must_be_present": ["vendor_name", "invoice_date", "total_amount"]
+}

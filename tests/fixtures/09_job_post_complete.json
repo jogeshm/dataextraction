@@ -1,0 +1,6 @@
+{
+  "text": "Job Posting\nWe are hiring a Backend Engineer\nCompany: Riverstone Labs\nJob Title: Backend Engineer\nLocation: Bengaluru, India (Hybrid)\nSalary: USD 90000 to USD 110000\nRequired skills: Python, FastAPI, PostgreSQL\nApplication deadline: 15 December 2026\nContact email: jobs@riverstone.example",
+  "expected_document_type": "job_post",
+  "must_be_null": [],
+  "must_be_present": ["job_title", "company_name", "location", "salary_range", "required_skills", "application_deadline", "contact_email"]
+}

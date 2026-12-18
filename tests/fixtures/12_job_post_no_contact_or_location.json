@@ -1,0 +1,6 @@
+{
+  "text": "Job posting - Field Technician\nCompany: Pine & Co\nRequired skills: Electrical safety, Driving license\nSalary: INR 400000 per year\nWalk-in interviews only. Location and contact email not printed on this flyer.",
+  "expected_document_type": "job_post",
+  "must_be_null": ["location", "application_deadline", "contact_email"],
+  "must_be_present": ["job_title", "company_name", "required_skills", "salary_range"]
+}

@@ -1,0 +1,6 @@
+{
+  "text": "Invoice from Blue Oak LLC\nBill to: Harbor & Co\nInvoice #: BO-991\nDate: 12 January 2026\nAmount due: USD 1840.00\n--- page cut off ---",
+  "expected_document_type": "invoice",
+  "must_be_null": ["due_date", "tax_amount"],
+  "must_be_present": ["vendor_name", "customer_name", "invoice_number", "invoice_date", "total_amount"]
+}

@@ -1,0 +1,6 @@
+{
+  "text": "From: Omar Shah <omar.shah@blueoak.example>\nTo: Finance Desk\nCc: AP Team\nSubject: Question about last month's invoice\nDate: 2 Dec 2026\n\nHi Finance,\nCan you resend the PDF? I cannot find the attachment.\nPlease reply by tomorrow.\nAction items:\n- Resend the invoice PDF\n\nRegards,\nOmar",
+  "expected_document_type": "email",
+  "must_be_null": [],
+  "must_be_present": ["sender_name", "sender_email", "subject", "date_sent", "action_items", "summary"]
+}

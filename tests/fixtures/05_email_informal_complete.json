@@ -1,0 +1,6 @@
+{
+  "text": "From: Priya Nair <priya.nair@northwind.example>\nTo: Accounts Team\nSubject: Need remittance advice\nDate: 4 November 2026\n\nHi team,\nPlease confirm receipt and send the remittance advice today.\nAction items:\n- Confirm receipt\n- Send remittance advice\n\nThanks,\nPriya",
+  "expected_document_type": "email",
+  "must_be_null": [],
+  "must_be_present": ["sender_name", "sender_email", "recipient_names", "subject", "date_sent", "action_items", "summary"]
+}

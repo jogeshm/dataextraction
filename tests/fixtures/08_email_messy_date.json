@@ -1,0 +1,6 @@
+{
+  "text": "From: nina.cho@riverstone.example\nTo: Hiring Panel\nSubject: Interview slots\nSent: 3rd Nov, 2026\n\nHi all,\nSharing two interview slots for next week. No action needed yet.\n\nNina Cho",
+  "expected_document_type": "email",
+  "must_be_null": ["action_items"],
+  "must_be_present": ["sender_email", "subject", "date_sent", "summary"]
+}

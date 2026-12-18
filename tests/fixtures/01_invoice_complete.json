@@ -1,0 +1,6 @@
+{
+  "text": "TAX INVOICE\nVendor: Acme Supplies Pvt Ltd\nCustomer: Northwind Traders\nInvoice No: INV-2048\nInvoice Date: 2026-11-03\nDue Date: 2026-11-17\nTax: 932.40\nGrand Total: INR 6112.40\nThank you for your business.",
+  "expected_document_type": "invoice",
+  "must_be_null": [],
+  "must_be_present": ["vendor_name", "customer_name", "invoice_number", "invoice_date", "due_date", "total_amount", "tax_amount"]
+}

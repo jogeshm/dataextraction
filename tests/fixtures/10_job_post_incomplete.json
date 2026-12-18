@@ -1,0 +1,6 @@
+{
+  "text": "We're hiring!\nCompany: Northwind Traders\nJob Title: Data Analyst\nLocation: Remote\nRequired skills: SQL, Excel, Python\nApply at careers@northwind.example\nSalary not listed. No closing date given.",
+  "expected_document_type": "job_post",
+  "must_be_null": ["salary_range", "application_deadline"],
+  "must_be_present": ["job_title", "company_name", "location", "required_skills", "contact_email"]
+}
