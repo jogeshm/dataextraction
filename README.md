@@ -1,4 +1,4 @@
-# Document Extractor
+# Document Extractor 
 
 This app turns messy text into clean, organized information.
 
