@@ -6,6 +6,21 @@ You can paste an invoice, email, or job post, even if the wording is incomplete 
 
 Anyone can use this pipeline to automate data extraction instead of copying details by hand.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Unstructured Input<br/>(Invoice / Email / Job Post)"] --> B["Agent / LLM Extraction<br/>(FastAPI + Gemini)"]
+    B --> C{"Schema Validation<br/>(Pydantic / Types)"}
+    C -- "Invalid / Parse Error" --> D["Retry / Fallback<br/>(Re-prompt or Flag Null)"]
+    D --> C
+    C -- "Valid" --> E["Structured JSON Output<br/>(document_type, data, missing_fields)"]
+```
+
+## Demo
+
+![Document Extractor Demo](assets/demo.gif)
+
 ## What it can extract
 
 - **Invoices**: vendor, customer, invoice number, dates, tax, and total
