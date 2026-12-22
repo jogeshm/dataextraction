@@ -32,7 +32,7 @@ pip install -r requirements.txt
 python -m uvicorn main:app --reload
 ```
 
-4. In a second terminal, start the demo screen:
+4. In a second terminal, start the demo screen (if asked for an email, leave it blank and press **Enter**):
 
 ```powershell
 python -m streamlit run app.py
